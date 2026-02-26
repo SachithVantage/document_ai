@@ -1,0 +1,24 @@
+mkdir document-ai
+cd document-ai
+mkdir backend
+cd backend
+python -m venv venv
+venv\Scripts\activate
+pip install fastapi uvicorn python-jose passlib bcrypt sqlalchemy
+pip install python-multipart
+pip install pypdf
+pip install PyPDF2 psycopg2
+
+pip uninstall bcrypt
+pip install bcrypt==3.2.2
+
+
+//////////////////////////////////////
+npm create vite@latest frontend
+✔ React
+✔ JavaScript (or TypeScript if you prefer)
+
+cd frontend
+npm install
+npm install axios react-router-dom
+npm run dev
