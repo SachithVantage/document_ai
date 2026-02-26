@@ -1,0 +1,16 @@
+# Virtual Environment
+venv/lib/
+venv/Scripts/
+venv/Include/
+venv/pyvenv.cfg
+
+# Uploaded files
+backend/files/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
